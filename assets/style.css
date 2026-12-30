@@ -1,0 +1,78 @@
+/* ---------- page ---------- */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    margin: 0;
+}
+
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ---------- controls and chart cards ---------- */
+.controls {
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.card {
+    background: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+/* ---------- slider colour ---------- */
+:root {
+    --Dash-Fill-Interactive-Strong: #c9505a;
+}
+
+.dash-slider-range {
+    background-color: #c9505a !important;
+}
+
+.dash-slider-thumb {
+    border-color: #c9505a !important;
+}
+
+/* ---------- KPI cards ---------- */
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.kpi-card {display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.kpi-card {
+    background: white;
+    border-radius: 8px;
+    padding: 14px;
+    border-top: 4px solid #c9505a;
+}
+
+.kpi-label {
+    font-size: 12px;
+    color: #6b6b6b;
+}
+
+.kpi-value {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 6px 0;
+    color: #2b2b2b;
+}
+
+.kpi-sub {
+    font-size: 12px;
+    color: #9aa0a6;
+}
